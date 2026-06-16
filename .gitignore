@@ -1,0 +1,10 @@
+# Build and binary outputs
+build/
+bin/
+out/
+
+# IDE and system artifacts
+.vscode/
+.idea/
+*.user
+.DS_Store
